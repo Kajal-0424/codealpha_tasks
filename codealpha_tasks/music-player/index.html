@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <div class="player">
+
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500"
+id="cover"
+class="cover">
+        <h2 id="songTitle">Shape of You</h2>
+
+        <audio id="audio">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+        <div class="time">
+            <span id="currentTime">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <input type="range" id="progress" value="0">
+
+        <div class="controls">
+
+            <button onclick="prevSong()">
+                <i class="fas fa-backward"></i>
+            </button>
+
+            <button onclick="playPause()" id="playBtn">
+                <i class="fas fa-play"></i>
+            </button>
+
+            <button onclick="nextSong()">
+                <i class="fas fa-forward"></i>
+            </button>
+
+        </div>
+
+        <div class="extra-controls">
+
+            <button id="shuffleBtn">🔀</button>
+            <button id="repeatBtn">🔁</button>
+
+        </div>
+
+        <div class="volume-box">
+
+            <i class="fas fa-volume-up"></i>
+
+            <input
+            type="range"
+            id="volume"
+            min="0"
+            max="100"
+            value="100">
+
+        </div>
+
+    </div>
+
+    <div class="playlist">
+
+        <h3>Playlist</h3>
+
+        <ul id="playlist"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
